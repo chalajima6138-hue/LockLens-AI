@@ -1,0 +1,627 @@
+.root {
+    -fx-font-family: "Segoe UI", "Inter", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f2f4fa;
+}
+
+.application,
+.main-shell,
+.content-wrapper,
+.page {
+    -fx-background-color: #f2f4fa;
+}
+
+.sidebar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent #e6e8f0 transparent transparent;
+    -fx-border-width: 0 1px 0 0;
+}
+
+.sidebar-scroll,
+.sidebar-scroll .viewport {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent;
+}
+
+.page-scroll,
+.page-scroll .viewport {
+    -fx-background-color: #f2f4fa;
+    -fx-border-color: transparent;
+}
+
+.page-scroll > .viewport > .page {
+    -fx-min-width: 0;
+}
+
+.brand-mark {
+    -fx-min-width: 38px;
+    -fx-min-height: 38px;
+    -fx-alignment: center;
+    -fx-background-color: #6254d9;
+    -fx-background-radius: 12px;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: 800;
+}
+
+.brand-name {
+    -fx-text-fill: #25243a;
+    -fx-font-size: 17px;
+    -fx-font-weight: 700;
+}
+
+.brand-subtitle,
+.sidebar-caption {
+    -fx-text-fill: #9899ac;
+    -fx-font-size: 10px;
+    -fx-font-weight: 700;
+}
+
+.nav-item {
+    -fx-background-color: transparent;
+    -fx-background-radius: 9px;
+    -fx-border-radius: 9px;
+    -fx-padding: 11px 12px;
+    -fx-cursor: hand;
+}
+
+.nav-item:hover {
+    -fx-background-color: #f4f3fc;
+}
+
+.nav-item:selected {
+    -fx-background-color: #f0effb;
+    -fx-border-color: #e7e4f8;
+}
+
+.nav-label {
+    -fx-text-fill: #686a7c;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+}
+
+.nav-item:selected .nav-label {
+    -fx-text-fill: #5c50cf;
+}
+
+.sidebar-scope {
+    -fx-background-color: #f7f8fc;
+    -fx-background-radius: 10px;
+    -fx-border-color: #eaebf2;
+    -fx-border-radius: 10px;
+    -fx-padding: 12px;
+}
+
+.scope-name {
+    -fx-text-fill: #444559;
+    -fx-font-size: 11px;
+    -fx-font-weight: 600;
+}
+
+.scope-note {
+    -fx-text-fill: #898b9d;
+    -fx-font-size: 10px;
+    -fx-wrap-text: true;
+}
+
+.collapse-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #898b9d;
+    -fx-font-size: 10px;
+    -fx-padding: 10px 6px 2px 6px;
+}
+
+.top-bar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent transparent #e7e9f1 transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.window-title-bar {
+    -fx-min-height: 38px;
+    -fx-pref-height: 38px;
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent transparent #eceef4 transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.window-title {
+    -fx-text-fill: #77798b;
+    -fx-font-size: 11px;
+    -fx-font-weight: 700;
+}
+
+.window-control {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6px;
+    -fx-text-fill: #696b7e;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 0;
+}
+
+.window-control:hover {
+    -fx-background-color: #f0f1f7;
+}
+
+.window-close:hover {
+    -fx-background-color: #c85c65;
+    -fx-text-fill: #ffffff;
+}
+
+.page-title {
+    -fx-text-fill: #29283c;
+    -fx-font-size: 28px;
+    -fx-font-weight: 700;
+}
+
+.section-title {
+    -fx-text-fill: #29283c;
+    -fx-font-size: 20px;
+    -fx-font-weight: 700;
+}
+
+.page-subtitle,
+.section-subtitle {
+    -fx-text-fill: #8b8d9f;
+    -fx-font-size: 12px;
+}
+
+.top-status {
+    -fx-background-color: #f6f7fb;
+    -fx-background-radius: 14px;
+    -fx-border-color: #e9eaf1;
+    -fx-border-radius: 14px;
+    -fx-padding: 7px 10px;
+}
+
+.top-status-text,
+.status-dot {
+    -fx-text-fill: #77798b;
+    -fx-font-size: 11px;
+}
+
+.status-ok {
+    -fx-text-fill: #3a9972;
+}
+
+.status-paused {
+    -fx-text-fill: #bd7d35;
+}
+
+.status-error {
+    -fx-text-fill: #c85c65;
+}
+
+.top-button,
+.secondary-button,
+.primary-button,
+.collapse-button {
+    -fx-cursor: hand;
+}
+
+.top-button,
+.secondary-button {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #55566a;
+    -fx-border-color: #e3e5ee;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 9px 13px;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+}
+
+.top-button:hover,
+.secondary-button:hover {
+    -fx-background-color: #f7f7fc;
+    -fx-border-color: #d3d1ec;
+}
+
+.primary-button {
+    -fx-background-color: #6254d9;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 15px;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+}
+
+.primary-button:hover {
+    -fx-background-color: #5447c5;
+}
+
+.hero-card {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e7e8f0;
+    -fx-border-radius: 14px;
+    -fx-background-radius: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(42, 43, 74, 0.045), 16, 0, 0, 4);
+}
+
+.hero-title,
+.hero-copy,
+.section-subtitle,
+.metric-detail,
+.jar-selection-info {
+    -fx-wrap-text: true;
+}
+
+.hero-eyebrow,
+.metric-title {
+    -fx-text-fill: #9293a5;
+    -fx-font-size: 10px;
+    -fx-font-weight: 800;
+}
+
+.hero-title {
+    -fx-text-fill: #29283c;
+    -fx-font-size: 22px;
+    -fx-font-weight: 700;
+}
+
+.hero-copy,
+.settings-line,
+.panel-subtitle {
+    -fx-text-fill: #818396;
+    -fx-font-size: 12px;
+}
+
+.metric-card,
+.panel,
+.empty-panel,
+.privacy-panel,
+.compact-stat {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-border-color: #e7e8f0;
+    -fx-effect: dropshadow(gaussian, rgba(42, 43, 74, 0.035), 12, 0, 0, 3);
+}
+
+.metric-card {
+    -fx-min-height: 108px;
+    -fx-border-width: 1px 1px 1px 3px;
+}
+
+.accent-blue {
+    -fx-border-color: #e7e8f0 #e7e8f0 #e7e8f0 #7295df;
+}
+
+.accent-green {
+    -fx-border-color: #e7e8f0 #e7e8f0 #e7e8f0 #6db596;
+}
+
+.accent-amber {
+    -fx-border-color: #e7e8f0 #e7e8f0 #e7e8f0 #d9a05f;
+}
+
+.accent-purple {
+    -fx-border-color: #e7e8f0 #e7e8f0 #e7e8f0 #8b7ae0;
+}
+
+.accent-red {
+    -fx-border-color: #e7e8f0 #e7e8f0 #e7e8f0 #d7757b;
+}
+
+.metric-value,
+.compact-value {
+    -fx-text-fill: #29283c;
+    -fx-font-size: 27px;
+    -fx-font-weight: 700;
+}
+
+.compact-value {
+    -fx-font-size: 14px;
+}
+
+.metric-detail {
+    -fx-text-fill: #898b9d;
+    -fx-font-size: 11px;
+}
+
+.panel-title,
+.empty-title {
+    -fx-text-fill: #343348;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+}
+
+.empty-title {
+    -fx-font-size: 15px;
+}
+
+.empty-copy {
+    -fx-text-fill: #85879a;
+    -fx-font-size: 11px;
+    -fx-text-alignment: center;
+}
+
+.privacy-panel {
+    -fx-background-color: #f5f4fc;
+    -fx-border-color: #e5e2f6;
+}
+
+.chart {
+    -fx-background-color: transparent;
+}
+
+.chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+.chart-vertical-grid-lines,
+.chart-horizontal-grid-lines {
+    -fx-stroke: #ececf3;
+}
+
+.axis {
+    -fx-tick-label-fill: #85879a;
+    -fx-font-size: 11px;
+}
+
+.axis-label {
+    -fx-text-fill: #85879a;
+}
+
+.default-color0.chart-bar {
+    -fx-bar-fill: #8174e2;
+}
+
+.event-list {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: #ffffff;
+    -fx-border-color: transparent;
+}
+
+.event-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #626477;
+    -fx-font-size: 10px;
+    -fx-padding: 8px 4px;
+    -fx-border-color: transparent transparent #f0f0f5 transparent;
+}
+
+.event-list .placeholder .label {
+    -fx-text-fill: #9293a5;
+}
+
+.separator .line {
+    -fx-border-color: #ececf3;
+}
+
+.text-field,
+.read-only-area {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8px;
+    -fx-border-color: #e1e3ec;
+    -fx-border-radius: 8px;
+    -fx-text-fill: #4a4b60;
+    -fx-prompt-text-fill: #a0a1b0;
+}
+
+.text-field:focused,
+.read-only-area:focused {
+    -fx-border-color: #9186e3;
+}
+
+.read-only-area .content {
+    -fx-background-color: #fbfbfd;
+}
+
+.read-only-area {
+    -fx-font-family: "Consolas", "Cascadia Mono", monospace;
+    -fx-font-size: 10px;
+}
+
+.thread-table {
+    -fx-background-color: transparent;
+    -fx-border-color: #ececf3;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.thread-table .column-header-background {
+    -fx-background-color: #f7f8fc;
+    -fx-background-radius: 8px 8px 0 0;
+}
+
+.thread-table .column-header,
+.thread-table .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #e9eaf1 transparent;
+}
+
+.thread-table .column-header .label {
+    -fx-text-fill: #76788b;
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+}
+
+.thread-table .table-cell {
+    -fx-text-fill: #515266;
+    -fx-font-size: 12px;
+    -fx-border-color: transparent transparent #f0f0f5 transparent;
+    -fx-padding: 8px;
+}
+
+.thread-table .table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.thread-table .table-row-cell:odd {
+    -fx-background-color: #fcfcfe;
+}
+
+.thread-table .table-row-cell:selected {
+    -fx-background-color: #efedfb;
+}
+
+.thread-table .table-row-cell:selected .table-cell {
+    -fx-text-fill: #4b42a8;
+}
+
+.deadlock-item {
+    -fx-background-color: #fff8f8;
+    -fx-background-radius: 9px;
+    -fx-border-color: #f1dfe0;
+    -fx-border-radius: 9px;
+}
+
+.jar-drop-area {
+    -fx-border-color: #d7d4ee;
+    -fx-border-style: segments(8, 6);
+    -fx-border-width: 1.5px;
+}
+
+.jar-drop-area:hover,
+.jar-drop-area.jar-drop-active {
+    -fx-background-color: #f7f6fd;
+    -fx-border-color: #8174e2;
+}
+
+.jar-drop-title {
+    -fx-text-fill: #45445c;
+    -fx-font-size: 15px;
+    -fx-font-weight: 700;
+}
+
+.jar-selection-info {
+    -fx-text-fill: #77798b;
+    -fx-font-size: 12px;
+    -fx-font-family: "Consolas", "Cascadia Mono", monospace;
+}
+
+.graph-node {
+    -fx-background-radius: 9px;
+    -fx-border-radius: 9px;
+    -fx-border-width: 1px;
+}
+
+.graph-lock-node {
+    -fx-background-color: #f5f3fc;
+    -fx-border-color: #e4e0f6;
+}
+
+.graph-thread-node {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e4ee;
+}
+
+.graph-owner-node {
+    -fx-background-color: #f1f8f5;
+    -fx-border-color: #dcece4;
+}
+
+.graph-node-button {
+    -fx-background-radius: 9px;
+    -fx-border-radius: 9px;
+    -fx-border-width: 1px;
+    -fx-padding: 7px 10px;
+    -fx-alignment: center-left;
+    -fx-cursor: hand;
+}
+
+.graph-node-button:hover {
+    -fx-border-color: #9c92e2;
+    -fx-effect: dropshadow(gaussian, rgba(42, 43, 74, 0.08), 8, 0, 0, 2);
+}
+
+.graph-node-kind {
+    -fx-text-fill: #9293a5;
+    -fx-font-size: 8px;
+    -fx-font-weight: 800;
+}
+
+.graph-node-title {
+    -fx-text-fill: #3e3d53;
+    -fx-font-size: 10px;
+    -fx-font-weight: 600;
+}
+
+.graph-node-meta {
+    -fx-text-fill: #818396;
+    -fx-font-family: "Consolas", "Cascadia Mono", monospace;
+    -fx-font-size: 9px;
+}
+
+.graph-edge {
+    -fx-text-fill: #8174c9;
+    -fx-font-size: 9px;
+    -fx-font-weight: 700;
+}
+
+.rag-mode {
+    -fx-text-fill: #5b58a3;
+    -fx-font-size: 11px;
+    -fx-font-weight: 800;
+    -fx-background-color: #f0effb;
+    -fx-background-radius: 7px;
+    -fx-padding: 7px 10px;
+}
+
+.rag-legend {
+    -fx-text-fill: #77798b;
+    -fx-font-size: 10px;
+    -fx-padding: 2px 3px 6px 3px;
+}
+
+.rag-details,
+.rag-explanation {
+    -fx-text-fill: #515266;
+    -fx-font-size: 12px;
+    -fx-line-spacing: 3px;
+}
+
+.rag-node-kind {
+    -fx-text-fill: #777b8d;
+    -fx-font-size: 9px;
+    -fx-font-weight: 800;
+}
+
+.rag-node-id {
+    -fx-text-fill: #4b5e9d;
+    -fx-font-size: 11px;
+    -fx-font-weight: 800;
+}
+
+.rag-node-name {
+    -fx-text-fill: #34384a;
+    -fx-font-size: 10px;
+    -fx-font-weight: 700;
+}
+
+.rag-node-state {
+    -fx-text-fill: #77798b;
+    -fx-font-size: 9px;
+}
+
+.rag-request-label,
+.rag-assignment-label {
+    -fx-font-size: 8px;
+    -fx-font-weight: 800;
+    -fx-background-color: rgba(255, 255, 255, 0.92);
+    -fx-background-radius: 4px;
+    -fx-padding: 3px 5px;
+}
+
+.rag-request-label {
+    -fx-text-fill: #b56b1d;
+}
+
+.rag-assignment-label {
+    -fx-text-fill: #27855e;
+}
+
+.rag-scroll {
+    -fx-background-color: #f8f9fc;
+    -fx-background: #f8f9fc;
+    -fx-border-color: #e7e9f1;
+    -fx-border-radius: 8px;
+}
+
+.code-line {
+    -fx-text-fill: #64657a;
+    -fx-font-family: "Consolas", "Cascadia Mono", monospace;
+    -fx-font-size: 10px;
+}
